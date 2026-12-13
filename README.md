@@ -6,6 +6,9 @@
 
 所有美术是运行时用 Canvas 画的像素图，所有音效是 WebAudio 合成的 —— **零外部素材，离线可玩**。
 
+> ▶ **在线玩**：<https://lijiaxin9527.github.io/forgemaster/>
+> （横屏；桌面直接用键鼠，平板可触屏）
+
 ![游戏画面](docs/screenshot.png)
 
 ---
